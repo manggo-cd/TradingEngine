@@ -1,4 +1,4 @@
-module github.com/TanishqM1/Orderbook
+module github.com/manggo-cd/TradingEngine/backend
 
 go 1.25.2
 
